@@ -124,15 +124,15 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada sobre el frotis de P03 / demostración / simulada / documental; describe]
-- **Origen de la sangre:** [Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura/SES / sangre capilar propia recogida en P03]
-- **Anticoagulante:** [EDTA / heparina / No consta]
-- **Código no identificativo del frotis P03:** [Completa]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha real de realización:** 27/10/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Realicé la práctica en su totalidad
+- **Modalidad realmente realizada:** Real autorizada sobre el frotis de P03 
+- **Origen de la sangre:** sangre capilar propia recogida en P03
+- **Anticoagulante:** No consta
+- **Código no identificativo del frotis P03:** Frotis propio
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -142,15 +142,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Anota el instrumental previsto en el apartado 4 que utilizaste realmente] |
-| Equipos | [Anota los equipos previstos en el apartado 4 que utilizaste realmente] |
-| Reactivos/materiales | [Anota los reactivos y materiales previstos en el apartado 4 que utilizaste realmente] |
+| Instrumental | portaobjetos, cristalizador, puente de tinción, pipetas Pasteur y frasco lavador |
+| Equipos |  microscopio óptico |
+| Reactivos/materiales |  colorante de Giemsa, agua destilada, metanol |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Material desechable contaminado con sangre] | [Biológicos o infecciosos] |
-| [Portaobjetos roto contaminado, si lo hubiera] | [Punzocortantes] |
-| [Envase no contaminado que el centro permita] | [Urbanos o asimilables a los urbanos] |
+| [Material desechable contaminado con sangre] | Portaobjetos con sangre |
+| [Portaobjetos roto contaminado, si lo hubiera] | no |
+| [Envase no contaminado que el centro permita] | papel de filtro y papel absorvente |
 
 Los restos de Giemsa, metanol y material con reactivo pueden requerir una ruta de residuo químico separada de las tres categorías de la tabla. Comprueba las FDS y las instrucciones del centro; no viertas reactivos al desagüe. Escribe «No aplica» en las filas que no correspondan.
 
@@ -162,9 +162,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe coloración, contraste, fondo, precipitados, artefactos y conservación celular. Remite al origen, anticoagulante y código no identificativo registrados en el apartado 7; anota control e incidencias. No formules diagnósticos.] |
+| Cálculos (si procede) | ninguno |
+| Configuración de equipos (si procede) | aumentos de 4x, 10x, 40x |
+| Características del producto o resultado final | coloración azul, contraste alto, fondo blanco, sin precipitados, sin artefactos y conservación celular óptima. Origen propio, sin anticoagulante y código no identificativo registrados en el apartado 7 |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -183,7 +183,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 2 — Extensión sanguínea previa a la tinción
 
-- **Archivo previsto:** `../assets/P05/P05_02_extension_previa.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/d4f1c4f8-798b-44f3-a3f3-e538202f8b5f" />
+
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
 - **Pie de foto:** [Indica el código no identificativo del frotis, su procedencia y si la imagen es propia o docente.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -194,7 +195,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 3 — Preparación extemporánea de la solución de Giemsa
 
-- **Archivo previsto:** `../assets/P05/P05_03_preparacion_Giemsa.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/29c3f946-37f5-4f83-ba2b-c2da7284074b" />
+
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
 - **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se preparó la solución.]
@@ -216,7 +218,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 5 — Aplicación de la solución de Giemsa
 
-- **Archivo previsto:** `../assets/P05/P05_05_aplicacion_Giemsa.jpg`
+- **Archivo previsto:**<img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/2a761da8-d930-4efa-bc7f-5f62c884892d" />
+
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
 - **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
@@ -227,7 +230,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 6 — Extensión teñida y seca
 
-- **Archivo previsto:** `../assets/P05/P05_06_extension_tenida.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/11a7e78a-b092-4ecf-a7dc-0717641dd18c" />
+
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
 - **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se obtuvo esta preparación.]
@@ -238,7 +242,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 7 — Eritrocito y plaquetas
 
-- **Archivo previsto:** `../assets/P05/P05_07_eritrocito_plaquetas.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/3bb6d1b0-8257-4852-b1df-8e7fbcaefbd7" />
+
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
 - **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
@@ -249,7 +254,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 8 — Leucocitos observados
 
-- **Archivo previsto:** `../assets/P05/P05_08_leucocitos.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/4c08ba73-dfee-493b-a585-cdbd61b147fe" />
+
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
@@ -262,19 +268,19 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-[Escribe aquí tu interpretación técnica.]
+Calidad alta y las estructuras han conservado su estructura, no se han utilizado anticoagulantes como se ha indicado en el apartado 7
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
 
-[Escribe aquí tu conclusión.]
+Si, a comparación con la P04, la observación al microscópio es mejor y da resultados más claros, permitiendo la perfecta observación de las diferentes células sanguíneas
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -282,19 +288,35 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
 
-   [Respuesta del alumnado]
+Al ser sangre recogida directamente en un capilar, que no ha necesitado anticoagulantes ni tratamientos para su conservación, la estructura de las células se ha mantenido intacta, facilitando la observacón
 
 **2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
 
-   [Respuesta del alumnado]
+   Diferenciación microscópica:
+
+Las estructuras que fijan eosina (colorante aniónico/ácido, con carga neta negativa en solución) muestran acidofilia y adquieren tonos rosados, anaranjados o rojizos (por ejemplo, la hemoglobina de los eritrocitos o los gránulos eosinófilos).
+
+Las estructuras que fijan colorantes básicos/catiónicos (como el azul de metileno y sus derivados, con carga positiva) muestran basofilia y toman tonos azules, violetas o purpuras (por ejemplo, ácidos nucleicos/núcleos celulares o gránulos basófilos).
+
+Por qué fijan uno y no otro: Depende de la carga eléctrica neta de las macromoléculas y grupos ionizables de la estructura celular al pH de tinción, así como de la afinidad química/estérica. Los componentes cargados positivamente (como proteínas básicas/cationes) atraen a la eosina (aniónica), mientras que los componentes cargados negativamente (como grupos fosfato de los ácidos nucleicos o ciertos glicosaminoglicanos/gránulos aniónicos) atraen a los colorantes básicos (catiónicos). Los colorantes neutros o complejos combinan ambas afinidades según el microentorno de cada estructura.
 
 **3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
 
-   [Respuesta del alumnado]
+ Relaciona la afinidad tintorial observada en la práctica con la utilidad de las tinciones tipo Romanowsky/hematológicas en sangre periférica: el contraste simultáneo entre componentes ácidos y básicos permite distinguir con claridad el citoplasma y los eritrocitos frente a núcleos, inclusiones o microorganismos.
+
+Explica por qué esto resulta clave para detectar parásitos intra y extracelulares en sangre periférica: permite diferenciar parásitos intracelulares (como Plasmodium o Babesia) dentro del hematíe sin confundirlos con restos nucleares o precipitados, y localizar parásitos extracelulares (como tripanosomas o microfilarias) frente al fondo y los elementos formes sanguíneos, evaluando morfología nuclear, citoplasmática y posición.
 
 **4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
 
-   [Respuesta del alumnado]
+Seguridad en reactivos (metanol y colorantes):
+
+El metanol es inflamable, volátil y tóxico por inhalación, contacto cutáneo o ingestión (riesgo de toxicidad sistémica/ocular), por lo que debe manipularse en campana extractora o zonas ventiladas, lejos de fuentes de ignición y con EPI adecuado (guantes compatibles, bata y protección ocular).
+
+Los colorantes (a menudo en disolución alcohólica y potencialmente irritantes o nocivos) requieren evitar contacto con piel y mucosas, prevenir salpicaduras y mantener el orden y etiquetado de frascos.
+
+Gestión de residuos:
+
+Los restos de metanol, soluciones colorantes y aguas de lavado contaminadas no deben verterse al desagüe convencional; deben segregarse en los contenedores específicos de residuos químicos/peligrosos (disolventes halogenados/no halogenados o residuos líquidos químicos según protocolo del laboratorio), y el material cortante o contaminado con sangre/muestra biológica debe gestionarse según la normativa de residuos biosanitarios/químicos del centro.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
