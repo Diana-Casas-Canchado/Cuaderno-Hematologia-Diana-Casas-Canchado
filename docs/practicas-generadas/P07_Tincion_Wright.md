@@ -101,14 +101,14 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
+- **Nombre y apellidos:** Diana casas Canchado
+- **Fecha real de realización:** 01/12/2026
 - **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Tinción real supervisada / demostración / imagen docente; describe]
-- **Origen de la muestra:** [Muestra residual cedida para docencia por el Banco de Sangre de Extremadura / sangre capilar propia / frotis docente]
-- **Código no identificativo y anticoagulante:** [Completa lo que conste, sin copiar datos personales o clínicos]
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Realicé toda la práctica en su totalidad
+- **Modalidad realmente realizada:** Tinción real supervisada
+- **Origen de la muestra:**  sangre capilar propia
+- **Código no identificativo y anticoagulante:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -118,15 +118,17 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | Frotis sanguíneo seco preparado según P03, tampón indicado por el inserto, agua destilada; portaobjetos y extensor, puente de tinción, cristalizador, pipetas Pasteur, frasco lavador, temporizador, y aceite de inmersión |
+| Equipos | Microscópio óptico |
+| Reactivos/materiales |  colorante de Wright |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Lanceta | Punzante |
+| Capilar | Cortopunzante |
+| Papel de filtro | asimilable a urbano |
+| Papel absorbente| asimilable a urbano |
+| agua destilada con restos de colorantes | químicos |
 
 Gestiona las soluciones de Wright y los líquidos de lavado como residuo químico según sus FDS y la ruta indicada por el centro; la tabla anterior no sustituye esa instrucción.
 
@@ -138,9 +140,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Microscopio/objetivos empleados; temporización y pH/dilución conforme al inserto, etiqueta o instrucciones del fabricante] |
-| Características del producto o resultado final | [Aspecto del frotis teñido: contraste, fondo, precipitados y conservación celular; origen de muestra, modalidad y limitaciones] |
+| Cálculos (si procede) |0,5 mL de solución de Wright y 0,5 mL de agua destilada |
+| Configuración de equipos (si procede) | Microscopio óptico, objetivos 4x, 10, 40x; temporización 1 minuto para inserto, 4 minutos para tinción y pH 7,5 |
+| Características del producto o resultado final | Aspecto del frotis teñido: contraste, fondo blanco, sin precipitados y conservación celular perfecta; origen de muestra propio, modalidad real y sin limitaciones |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -159,7 +161,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 ### Imagen 2 — Extensión sanguínea previa a la tinción
 
-- **Archivo previsto:** `../assets/P07/P07_02_extension_previa.jpg`
+- **Archivo previsto:** <img width="1148" height="2040" alt="image" src="https://github.com/user-attachments/assets/d978499e-51ee-4bd5-aa8c-a54b12cbd73d" />
+
 - **Texto alternativo:** Extensión sanguínea seca antes de aplicar la tinción de Wright.
 - **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -170,7 +173,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 ### Imagen 3 — Primera fase de tinción con Wright
 
-- **Archivo previsto:** `../assets/P07/P07_03_primera_fase.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/99f85bbd-0d75-4f45-9b11-c0280c8518ba" />
+
 - **Texto alternativo:** Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.
 - **Pie de foto:** [Indica el momento del procedimiento y el tiempo aplicado según las instrucciones del fabricante.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -181,7 +185,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 ### Imagen 4 — Aplicación de la mezcla de colorante y tampón
 
-- **Archivo previsto:** `../assets/P07/P07_04_mezcla_colorante_tampon.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/a624baa6-989f-44b6-aa3d-be11d454a3db" />
+
 - **Texto alternativo:** Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.
 - **Pie de foto:** [Indica los volúmenes y el tiempo solo si coinciden con el inserto, la etiqueta o las instrucciones del fabricante.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -192,7 +197,9 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 ### Imagen 5 — Extensión final teñida
 
-- **Archivo previsto:** `../assets/P07/P07_05_extension_tenida.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/7173e161-177f-4c0d-9f83-90a0bf36443d" />
+
+
 - **Texto alternativo:** Extensión sanguínea seca después de completar la tinción de Wright.
 - **Pie de foto:** [Describe el aspecto general y la modalidad/origen; no formules diagnósticos.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -203,7 +210,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 ### Imagen 6 — Imagen microscópica de eritrocito
 
-- **Archivo previsto:** `../assets/P07/P07_06_eritrocito.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/642a8b29-3fb6-4c2d-8cb3-424709376e6f" />
+
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con Wright.
 - **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -214,7 +222,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 ### Imagen 7 — Neutrófilo
 
-- **Archivo previsto:** `../assets/P07/P07_07_neutrofilo.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/e07608ee-5071-47be-a4d1-50843689973e" />
+
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -293,19 +302,23 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la utilidad y los límites de una tinción hematológica y comparar preparaciones con trazabilidad de reactivo y origen. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+Observación: En la extensión teñida con Wright se observa calidad alta, aspecto de hematíes normal, leucocitos y plaquetas normales, y ausencia de fondo teñido o precipitados.
+
+Cálculo: 0,5 mL de solución de Wright + 0,5 mL de agua destilada, ph 7,5.
+
+Hipótesis: A partir de la trazabilidad del reactivo, el origen de la muestra y los controles disponibles, los hallazgos frente a la otra preparación comparada sugieren una perfecta adherencia de los diferentes colorantes a las estructuras de las células.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+se alcanzó el objetivo de reconocer la utilidad y límites de la tinción de Wright y comparar preparaciones con trazabilidad, lo cual se sostiene en la evidencia de las diferentes células sanguíneas y presenta las limitaciones propias de la modalidad realizada
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -313,19 +326,19 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Tiempos y dilución:** ¿Qué efecto podría tener sobre la tinción apartarse de los tiempos o de la proporción colorante:tampón indicados por el fabricante? Justifica tu respuesta con el resultado observado.
 
-   [Respuesta del alumnado]
+  Apartarse de los tiempos o de la proporción colorante: tampón indicada por el fabricante modifica el equilibrio de tinción, el pH efectivo o la estabilidad del colorante en solución, pudiendo alterar el contraste, provocar virajes cromáticos o generar precipitados, lo que en esta práctica se relaciona con el tiempo de secado y fijación .
 
 **2. Interpretación. Precipitado o estructura celular:** Si observas partículas o un fondo teñido, ¿qué criterios de la preparación, el lavado y el colorante revisarías antes de interpretarlos como estructuras celulares?
 
-   [Respuesta del alumnado]
+Antes de interpretar partículas o un fondo teñido como estructuras celulares, revisaría la preparación (grosor de la extensión, bordes/cola o restos celulares), el lavado (eliminación suficiente y homogénea del exceso de colorante) y el colorante (estado de la solución, mezcla con el tampón y ausencia de precipitados o evaporación), valorando además la morfología y el plano focal en relación con la observación final de las células snaguíneas.
 
 **3. Conclusiones. Comparación de tinciones:** ¿Qué diferencia observable encuentras entre Wright y otra tinción hematológica trabajada? ¿Qué limitaciones impiden atribuirla únicamente al colorante?
 
-   [Respuesta del alumnado]
+Entre la tinción de Wright y la otra tinción hematológica trabajada se aprecia [indicar diferencia observable concreta de contraste, tono, nitidez o fondo], pero esta diferencia no puede atribuirse únicamente al colorante porque también influyen los parámetros del procedimiento (tiempos, lavados, proporción/tampón), la trazabilidad y conservación de los reactivos y las características de cada muestra o preparación.
 
 **4. Aprendizaje y transferencia. Bioseguridad y residuos:** ¿Qué medida aplicarías para reducir la exposición a sangre, lancetas y colorantes, y cómo separarías los residuos generados?
 
-   [Respuesta del alumnado]
+Para reducir la exposición a sangre, lancetas y colorantes aplicaría el uso continuo de EPI (guantes, bata y protección ocular), extremaría la precaución en el manejo y eliminación de material cortopunzante sin maniobras de riesgo y trabajaría con control de salpicaduras y ventilación adecuada, separando los residuos en contenedores rígidos para material cortopunzante, contenedores específicos para residuos biológicos/contaminados y envases de residuos químicos para reactivos y colorantes, sin verter al desagüe, tal como corresponde en esta sesión.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
