@@ -96,13 +96,13 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha real de realización:** 10/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Realicé toda la práctica en su totalidad
+- **Modalidad realmente realizada:** Real autorizada
+- **Código o descripción del material/dataset:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -112,13 +112,17 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
+| Instrumental |  Portaobjetos, lancetas, capilares microhematocrito heparinizados, cristalizador, puente de tinción, pipetas Pasteur, frasco lavador, EPI, colorantes May-Grünwald y Giemsa, agua
+ |
+| Equipos | Microscópio óptivo |
 | Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel de filtro | asimilables a los urbanos |
+| papel absorvente| asimilables a los urbanos |
+| lanceta         | punzante                  |
+| capilar         | cortopunzante             |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -128,9 +132,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) |  |
+| Configuración de equipos (si procede) | microscópio óptico, objetivos 4x, 10, 40x  |
+| Características del producto o resultado final | observación nítida de las células |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -138,7 +142,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 1 — Materiales y preparación inicial
 
-- **Archivo previsto:** `../assets/P06/P06_01_preparacion.jpg`
+- **Archivo previsto:** <img width="2000" height="1500" alt="WhatsApp Image 2026-12-08 at 10 43 48 (2)" src="https://github.com/user-attachments/assets/b97addd0-6936-4f1b-9da8-8ddf135b03fb" />
+
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
 - **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -149,7 +154,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 2 — Extensión sanguínea
 
-- **Archivo previsto:** `../assets/P06/P06_02_extension_sanguinea.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/382e68c6-71a5-4786-b3c9-0c3c665308b8" />
+
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
 - **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -160,7 +166,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 3 — Procedimiento de tinción: adición de May-Grünwald
 
-- **Archivo previsto:** `../assets/P06/P06_03_adicion_may_grunwald.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/46a27b7e-3083-47b4-989a-acccfe0d68b1" />
+
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
 - **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -226,7 +233,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 9 — Monocito
 
-- **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/bbb99707-cf71-4cfa-9be9-420d7e1e7d93" />
+
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -248,7 +256,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 11 — Plaqueta
 
-- **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/5d098055-8553-4d72-94c2-2a4ecd173181" />
+
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -259,7 +268,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 12 — Gestión de residuos: colorantes
 
-- **Archivo previsto:** `../assets/P06/P06_12_gestion_residuos_colorantes.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/b7602606-4add-4d9f-bd8e-69b8272a3538" />
+
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
 - **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -280,7 +290,15 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
+|  Eritrocitos | Rosa asalmonado o anaranjado pálido (con zona central más clara)  | Acidofilia: La hemoglobina es una proteína básica (con carga neta positiva al pH tamponado de la tinción), por lo que atrae y fija la eosina, que es un colorante ácido (aniónico, con carga negativa).  |
+| Núcleos de leucocitos  | Violeta oscuro o púrpura intenso  | Basofilia / Efecto Romanowsky: El ADN y la cromatina contienen abundantes grupos fosfato cargados negativamente, por lo que fijan los colorantes básicos (catiónicos) como el azul de metileno y sus productos de oxidación (azures), formando complejos púrpura característicos junto con la eosina.  |
+|  Citoplasma de linfocitos | Azul claro o azul cielo (más intenso en la periferia)  | Basofilia moderada: Contiene ribosomas ricos en ARN (con carga negativa por sus grupos fosfato), que presentan afinidad por los colorantes básicos (azul de metileno/azures), aunque en menor concentración que el núcleo.  |
+| Citoplasma de monocitos  | Azul grisáceo pálido  | Basofilia leve: Presenta menor densidad de ARN ribosómico que el linfocito y finos gránulos azurófilos dispersos, fijando de forma tenue los colorantes básicos (azul de metileno y azures).  |
+| Gránulos de neutrófilos  | Lila tenue, rosado pálido o violáceo muy fino  | Afinidad neutra / mixta: Los gránulos específicos (secundarios) no muestran afinidad marcada ni por colorantes ácidos ni básicos aislados, fijando complejos neutros de eosina y azures, mientras que los gránulos azurófilos (primarios) captan tonos púrpura por los azures.  |
+| Gránulos de eosinófilos  |  Rojo anaranjado brillante | Acidofilia intensa: Sus gránulos contienen proteínas fuertemente básicas (como la proteína básica mayor, rica en arginina) con carga positiva, que fijan intensamente el colorante ácido (eosina).  |
+| Gránulos de basófilos  | Azul oscuro casi negro o púrpura muy intenso  |  Basofilia intensa (metacromasia): Contienen sustancias fuertemente ácidas (polianiones como la heparina y el condroitín sulfato) con alta densidad de cargas negativas, que atraen con fuerza los colorantes básicos (azul de metileno y azures). |
+| Plaquetas  |  Granulómero púrpura/violáceo rodeado de hialómero azul claro |  Afinidad mixta: El granulómero central contiene gránulos que fijan los azures (tonalidad púrpura), mientras que el hialómero periférico presenta ligera basofilia (azul pálido) por su contenido en ARN y proteínas citoplasmáticas. |
+
 
 [Continúa la tabla si es necesario.]
 
@@ -288,7 +306,14 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 Concluye qué ventajas e inconvenientes observas en la tinción de May-Grünwald-Giemsa con respecto a la tinción de Giemsa. Basa la comparación en la preparación realizada, el contraste y la diferenciación de los elementos formes, la secuencia de trabajo y cualquier limitación o incidencia observada. Distingue tus observaciones de la información teórica.
 
-[Escribe aquí tu conclusión comparativa.]
+|Aspecto|	May-Grünwald-Giemsa	|Giemsa|
+|---|---|---|
+|    Composición tintorial   |            Combina eosina y azul de metileno (en solución metanólica) con los componentes de Giemsa (azures de metileno, azul de metileno y eosina).            |  Emplea principalmente azures de metileno, azul de metileno y eosina en solución tamponada.    |
+|    Fijación   |         Incorpora fijación metanólica directa en su primera etapa junto con la tinción inicial.               |  Requiere una fijación previa (habitualmente con metanol) antes de aplicar el colorante.    |
+|    Secuencia operativa   |         Más extensa, con fases sucesivas, diluciones, tiempos y lavados adicionales.               |   Más directa y breve una vez fijada la muestra   |
+|  Contraste y matices     |              Ofrece una gama cromática amplia y un contraste fino entre estructuras acidófilas, basófilas y neutras.          |  Proporciona un contraste sólido y característico del efecto Romanowsky, con menor gradación previa aportada por un reactivo combinado inicial.    |
+|   Sensibilidad a variaciones    |    Mayor dependencia del control de tiempos, lavados y pH en cada etapa para evitar precipitados o desvíos cromáticos                |   Menor número de pasos críticos de tinción, aunque igualmente sensible al pH del tampón y a los tiempos de exposición.   |
+
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -296,19 +321,31 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Control del tiempo de fijación y tinción:** ¿Cómo afectó el tiempo exacto de exposición al colorante May-Grünwald (fijación con metanol) a la adherencia de la muestra o al contraste final?
 
-   [Respuesta del alumnado]
+Qué considerar: Relaciona el tiempo exacto de exposición al colorante May-Grünwald (cuya base metanólica fija la extensión al tiempo que inicia la tinción) con:
+
+Adherencia y fijación celular: Un tiempo insuficiente o un secado/fijación inadecuado puede favorecer el desprendimiento o alteración morfológica de células en los lavados posteriores; un exceso puede deshidratar en exceso o endurecer la película.
+
+Contraste final: El tiempo de contacto determina la intensidad de la tinción previa antes de pasar a Giemsa, influyendo en el equilibrio cromático final y en la limpieza del fondo.
 
 **2. Interpretación. Identificación de agregados plaquetarios vs. inclusiones:** Si detectas acumulaciones violáceas de pequeño tamaño, ¿qué características morfológicas o metodológicas te permiten diferenciar si se trata de agrupaciones plaquetarias reales o de un precipitado de azures de metileno?
 
-   [Respuesta del alumnado]
+ Criterios morfológicos y metodológicos para distinguirlos:
+
+Agregados plaquetarios reales: Suelen presentar tamaño uniforme dentro de un rango pequeño y contornos redondeados/irregulares suaves, a menudo con un halo o zona periférica azul pálida (hialómero) y un centro violáceo/púrpura granular (granulómero); con frecuencia se localizan en la cola o bordes de la extensión o cerca de restos/fibrina, y pueden aparecer aislados o en grupos coherentes con aspecto celular.
+
+Precipitados de azures de metileno (u otros colorantes): Tienen forma irregular, cristalina o amorfa, bordes angulosos o granulares muy heterogéneos, ausencia de estructura celular (no muestran diferenciación hialómero/granulómero), a menudo se superponen indistintamente sobre el fondo o sobre distintas células/hematíes en un mismo plano focal superficial, y suelen asociarse a fallos en filtración, lavado insuficiente, secado defectuoso o diluciones/tiempos no óptimos.
 
 **3. Conclusiones. Nitidez de estructuras citoplasmáticas y nucleares:** ¿En qué elementos formes específicos o estructuras celulares se aprecia con mayor claridad la ventaja del efecto Romanowsky de la tinción combinada?
 
-   [Respuesta del alumnado]
+ Qué considerar: El efecto Romanowsky (interacción entre eosina y colorantes básicos/azures de metileno en medio tamponado) destaca especialmente en:
+
+Núcleos leucocitarios: permite apreciar con nitidez la cromatina (laxa o condensada) y la segmentación/lobulación nuclear en tonos púrpura/violeta.
+
+Citoplasmas y gránulos citoplasmáticos: facilita distinguir el matiz azulado del ARN citoplasmático frente a la tonalidad de las granulaciones (neutrófilas, eosinófilas o basófilas) y de las plaquetas (granulómero y hialómero), logrando un contraste claro respecto al fondo y a los eritrocitos.
 
 **4. Aprendizaje y transferencia. Bioseguridad y gestión de residuos químicos:** ¿Qué hábito o medida de seguridad de la manipulación de metanol y colorantes es más eficaz para reducir riesgos ambientales y laborales?
 
-   [Respuesta del alumnado]
+   Segregar sistemáticamente los residuos químicos peligrosos en sus contenedores específicos (evitando vertidos al desagüe) combinada con el uso de EPI adecuado (guantes resistentes a disolventes/reactivos, bata y protección ocular) y trabajo en zona ventilada/campana al manipular metanol y colorantes.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
