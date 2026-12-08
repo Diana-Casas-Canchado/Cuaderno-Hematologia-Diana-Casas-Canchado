@@ -172,7 +172,9 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 1 — Materiales y equipos
 
-- **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
+- **Archivo previsto:** <img width="1152" height="2048" alt="WhatsApp Image 2026-12-08 at 10 43 48" src="https://github.com/user-attachments/assets/bfd309c4-f5cc-4688-ac46-0aeef4afd9bc" />
+<img width="921" height="2048" alt="WhatsApp Image 2026-12-08 at 10 43 48 (1)" src="https://github.com/user-attachments/assets/dba983f5-f44d-4c29-baa9-d0ba2de69320" />
+
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
 - **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
