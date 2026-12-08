@@ -108,13 +108,13 @@ El procedimiento específico debe quedar contrastado con el modelo de cámara, e
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha real de realización:** 19/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Diana Casas Canchado y Pablo Molano Sánchez
+- **Rol o tarea principal:** Extracción de mi propia sangre y observación al microscopio
+- **Modalidad realmente realizada:** Real autorizada 
+- **Código o descripción del material/dataset:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -124,13 +124,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental |  cámara Improved Neubauer y cubreobjetos específico; micropipeta de volumen adecuado y puntas; tubos para preparar la dilución; contador manual |
+| Equipos | microscopio óptico |
+| Reactivos/materiales |  líquido de Hayem y sangre capilar propia |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| dilución de sangre y líquido de Hayem |  Biológicos o infecciosos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,9 +140,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
+| Cálculos (si procede) | 2,5 microlitros de sangre + 497,5 microlitros de líquidos de Hayem|
+| Configuración de equipos (si procede) | microscopio óptico, objetivos 4x, 10, 40x |
+| Características del producto o resultado final | [Describe la distribución observada uniforme, concordancia entre lados: juntos por los lados, separados por el centro, origen de la muestra propio y sin incidencias |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -150,7 +150,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 1 — Materiales y preparación inicial
 
-- **Archivo previsto:** `../assets/P08/P08_01_preparacion.jpg`
+- **Archivo previsto:** <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/607f5644-a221-4a4b-a25a-4a7ecc773562" />
+
 - **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
 - **Pie de foto:** [Describe los materiales y la muestra codificada; indica procedencia y modalidad, sin fotografiar etiquetas identificativas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -159,7 +160,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 2 — Preparación de la dilución
 
-- **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
+- **Archivo previsto:** <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/bb74a838-75de-4bd6-bcaa-22ee1765885c" />
+
 - **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
 - **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -168,7 +170,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 3 — Carga de la cámara
 
-- **Archivo previsto:** `../assets/P08/P08_03_carga_camara.jpg`
+- **Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/b9aa8f7d-4009-4ad3-a30f-4504b64b5a68" />
+
 - **Texto alternativo:** Carga por capilaridad de la cámara Improved Neubauer con la dilución preparada.
 - **Pie de foto:** [Documenta la carga y señala si se observan burbujas, rebose o llenado irregular; indica la modalidad y el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -177,7 +180,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 4 — Cuadrante 1
 
-- **Archivo previsto:** `../assets/P08/P08_04_cuadrante_1.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="WhatsApp Image 2026-11-26 at 13 00 27" src="https://github.com/user-attachments/assets/0b3b2945-0383-4393-bc97-b3957cc06eb0" />
+
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 1 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -186,7 +190,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 5 — Cuadrante 2
 
-- **Archivo previsto:** `../assets/P08/P08_05_cuadrante_2.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="WhatsApp Image 2026-11-26 at 13 01 47" src="https://github.com/user-attachments/assets/20f8b1e6-2002-4f79-8730-34dbba1e0290" />
+
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -195,7 +200,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 6 — Cuadrante 3
 
-- **Archivo previsto:** `../assets/P08/P08_06_cuadrante_3.jpg`
+- **Archivo previsto:** <img width="1148" height="2040" alt="image" src="https://github.com/user-attachments/assets/278430d6-7cef-48c4-b5d4-33828c870988" />
+
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -204,7 +210,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 7 — Cuadrante 4
 
-- **Archivo previsto:** `../assets/P08/P08_07_cuadrante_4.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/5bc31ed8-8f46-40f2-b262-66c863be9f95" />
+
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -213,7 +220,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 ### Imagen 8 — Cuadrante 5
 
-- **Archivo previsto:** `../assets/P08/P08_08_cuadrante_5.jpg`
+- **Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/a959e096-2715-4d3c-869e-76fc27666b30" />
+
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 5 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -224,7 +232,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  |  No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -236,7 +244,7 @@ Aplicar reglas de recuento, volumen, dilución y unidades a la muestra o modalid
 
 Valora razonadamente si alcanzaste el objetivo y conecta tu conclusión con el recuento, los cálculos y el procedimiento realmente realizados. Explica qué evidencia la sostiene y cuáles fueron sus limitaciones.
 
-[Escribe aquí tu conclusión.]
+Objetivo alcanzado, se realiza acorde con el protocolo adjunto, como se observan en las imágenes, se realiza un recuento eritrocitario óptimo, la única limitación que encontramos fue aprender a observar la cámara de Neuvabuer 
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -244,19 +252,21 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso previo a la lectura al microscopio (homogeneización de la dilución, colocación del cubreobjetos o carga por capilaridad) resultó más crítico en tu caso y cómo verificaste que se ejecutó correctamente?
 
-   [Respuesta del alumnado]
+   Introducir la dilución en la ranura que queda entre la cámara y el cubreobjetos
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-   [Respuesta del alumnado]
+   habría dado un resultado erroneo
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
-   [Respuesta del alumnado]
+   precisión en el recuento para no contar eritrocitos de más o de menos
 
 **4. Aprendizaje y transferencia:** Si tuvieras que formar a un compañero que realiza esta práctica por primera vez, ¿qué tres consejos prácticos le darías basándote en los errores o dificultades que has encontrado hoy?
 
-   [Respuesta del alumnado]
+1. Homogeneiza bien la dilución y carga sin burbujas ni rebose: Mezcla suavemente antes de cargar y llena el retículo por capilaridad de una sola vez, evitando aire atrapado o exceso de líquido en los canales laterales.
+2. Espera brevemente a que sedimenten y enfoca en el cuadro central: Deja reposar la cámara un par de minutos para que los hematíes se asienten en un único plano y cuenta en los 5 cuadrantes medianos del cuadro central (4 esquinas y 1 central), respetando la regla de los bordes superior/izquierdo o inferior/derecho.
+3. Aplica el factor de dilución y superficie exactos: Multiplica las células contadas por el factor correspondiente a tu dilución y al volumen total de los 5 cuadros medianos (normalmente $0{,}02\text{ mm}^3$ en cámara de Neubauer improved) para obtener la concentración 
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
