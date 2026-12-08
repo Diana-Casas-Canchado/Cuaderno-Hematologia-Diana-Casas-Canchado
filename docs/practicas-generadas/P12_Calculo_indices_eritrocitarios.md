@@ -112,15 +112,14 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Caso elegido:** [A / B / C / D; solo uno]
-- **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
-
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha real de realización:** 24/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Realizado todo sola
+- **Modalidad realmente realizada:** documental
+- **Caso elegido:**  B
+- **Código o descripción del material/dataset:** Caso ficticio P12
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 8.1 Verificación previa
@@ -129,13 +128,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Calculadora básica, si se utiliza; de lo contrario, «No aplica»] |
+| Instrumental | Calculadora científica |
 | Equipos | No aplica; actividad documental sin analizador ni muestra. |
-| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
+| Reactivos/materiales | Tabla del caso elegido, material de escritura y hoja auxiliar |
 
 | Residuo previsto | Tipo |
 |---|---|
-| Papel usado, si se desecha | [Urbanos o asimilables a los urbanos / No aplica si se conserva] |
+| Papel usado, si se desecha | asimilables a los urbanos  |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -145,7 +144,7 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
+| Cálculos (si procede) | tabla de caso B |
 | Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
 | Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
 
@@ -166,14 +165,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 2,70 × 10¹²/L |
-| Hb |  |  |  | 100 g/L |
-| Hct |  |  |  | 30 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 19,0 fL |
-| RDW-CV |  |  |  |  |
+| RBC | Recuento de eritrocitos (glóbulos rojos) | Número total de eritrocitos por unidad de volumen de sangre. | Dato de entrada (medición directa en analizador o recuento) | 2,70 × 10¹²/L |
+| Hb | Concentración de hemoglobina | Masa de hemoglobina presente por unidad de volumen de sangre. | Dato de entrada (medición espectrofotométrica) | 100 g/L |
+| Hct | Hematocrito | Proporción porcentual del volumen sanguíneo total ocupada por los eritrocitos. | Dato de entrada (Hct = RBC x VCM / 10) | 30 % |
+| VCM | Volumen corpuscular medio | Volumen promedio de un eritrocito individual. | VMC = Hct (%) x 10 / RBC (10[12]/L|  111,1 fL|
+| HCM | Hemoglobina corpuscular media | Masa promedio de hemoglobina contenida en cada eritrocito. | HCM = Hb (g/L) / RBC (10[12]/L | 37 pg |
+| CHCM | Concentración de hemoglobina corpuscular media | Concentración media de hemoglobina dentro de un volumen determinado de eritrocitos. | CHCM = Hb (g/L) x 100 / Hct (%) | 333,3 g/L |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios | Dispersión absoluta (anchura) de los volúmenes eritrocitarios respecto al VCM. | Dato de entrada (no se calcula) | 19,0 fL |
+| RDW-CV | Coeficiente de variación de la distribución eritrocitaria (amplitud de distribución eritrocitaria) | Variabilidad porcentual relativa del tamaño de los eritrocitos (anisocitosis) respecto al VCM. | RDW-CV = DE_VCM (fL)/ VCM (fL) x 100 | 17,1 % |
 
 ### Caso C
 
@@ -209,19 +208,22 @@ La actividad es documental y no requiere fotografías de muestras, equipos ni pr
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
 
-[Escribe aquí tu interpretación técnica.]
+Clasificación según VCM: El caso es macrocítico, ya que VCM = 111,1 fL supera el límite de 100 fL establecido para la actividad.  
+Valoración de la concentración de Hb con CHCM: La CHCM es de 333,3 g/L, valor igual o superior al umbral de 300 g/Lfijado como referencia para hipocromía en esta actividad (por tanto, no se clasifica como hipocrómica según este criterio, situándose en el rango normocrómico didáctico).   
+Valoración de la variación del tamaño con RDW-CV: El RDW-CV es de 17,1%, por encima del intervalo didáctico 11,5–15,7%, lo que indica anisocitosis (mayor dispersión relativa de los volúmenes eritrocitarios).   
+Valoración de Hb, Hct y RBC frente a intervalos de adulto: Los valores registrados Hb = 100 g/L, Hct = 30% y RBC = 2,70 x 10^{12} L muestran un descenso concordante con un patrón compatible con anemia (y no con eritrocitosis) frente a los intervalos habituales de adulto, aunque su interpretación definitiva queda sujeta al intervalo de referencia que proporcione el docente y no constituye un diagnóstico clínico. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿Has alcanzado el objetivo de calcular e interpretar el hemograma de serie roja del caso elegido? Justifica tu valoración a partir del patrón identificado, menciona patologías o causas que pueden cursar con él y explica por qué el hemograma aislado no permite establecer un diagnóstico.
 
-[Escribe aquí tu conclusión.]
+Sí, se ha alcanzado el objetivo de calcular e interpretar la serie roja del caso seleccionado, obteniendo VCM = 111,1 fL, HCM = 37,0 pg, CHCM = 333,3 g/L y RDW-CV = 17,1%, con coherencia verificada entre RBC, VCM y Hct. El caso presenta un descenso de Hb, Hct y RBC (patrón compatible con anemia frente a los intervalos habituales de adulto), asociado a un VCM de $111,1 fL (> 100 fL, patrón macrocítico), una CHCM de 333,3 g/L  y un RDW-CV de 17,1% . La coherencia de los cálculos y la clasificación directa de cada índice respaldan que el objetivo técnico e interpretativo de la actividad documental se ha cumplido. 
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -229,19 +231,19 @@ Responde individualmente a partir del caso que elegiste.
 
 **1. Cálculo:** ¿Qué comprobación te ayudó a detectar un posible error de unidades o de sustitución?
 
-   [Respuesta del alumnado]
+   La comprobación más útil para detectar errores de unidades o de sustitución es comprobar la coherencia del hematocrito a partir del recuento de eritrocitos y del volumen corpuscular medio, verificando que el valor resultante coincide aproximadamente con el hematocrito facilitado del 30 %, junto con la revisión explícita de las unidades en cada cálculo —como mantener la hemoglobina en gramos por litro y el recuento de eritrocitos en diez a la doce por litro al hallar la hemoglobina corpuscular media, expresar el coeficiente de variación de la amplitud de distribución eritrocitaria en porcentaje dividiendo la desviación estándar entre el volumen corpuscular medio sin confundir ambos conceptos y comprobar que la magnitud final encaja con la escala esperada del parámetro—.
 
 **2. Pruebas complementarias:** ¿Qué dato o prueba diagnóstica adicional tendría más valor para distinguir las causas que propusiste y por qué?
 
-   [Respuesta del alumnado]
+  El recuento de reticulocitos (junto con la determinación de vitamina B12 y ácido fólico) tendría un valor especialmente alto para distinguir entre las causas macrocíticas propuestas: un recuento de reticulocitos elevado orienta hacia una respuesta regenerativa medular (como hemólisis o sangrado reciente), mientras que un recuento bajo o inadecuado con niveles descendidos de vitamina B12 o folato respalda una alteración de la maduración/síntesis de ADN (anemia megaloblástica), sin perjuicio de valorar también pruebas hepáticas o tiroideas según el contexto. 
 
 **3. Extensión de sangre periférica:** ¿En tu caso concreto, sería de utilidad realizar una extensión, tinción y observación al microscopio? ¿Por qué?
 
-   [Respuesta del alumnado]
+Sí, sería de gran utilidad realizar una extensión, tinción y observación microscópica porque en un patrón macrocítico con anisocitosis (VCM = 111,1 fL, RDW-CV = 17,1 %) permite evaluar directamente la morfología de los eritrocitos (diferenciando macroovalocitos, policromasia asociada a reticulocitos o esquistocitos/esferocitos), observar si existen neutrófilos hipersegmentados y comprobar la ausencia de agregados celulares o artefactos que afecten a la lectura de los índices. 
 
 **4. Parámetros:** ¿Qué dos parámetros de los anteriores consideras más importantes en el estudio de las anemias? ¿Por qué?
 
-   [Respuesta del alumnado]
+  Los dos parámetros más importantes en el estudio inicial de las anemias son la hemoglobina  y el volumen corpuscular medio VCM: la Hb define de forma directa la capacidad de transporte de oxígeno y permite determinar si existe anemia según el intervalo de referencia correspondiente, mientras que el VCM constituye el eje morfológico principal para clasificar inicialmente el proceso en microcítico, normocítico o macrocítico y orientar el estudio complementario. 
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
